@@ -1,5 +1,5 @@
 // Get your free API key from: https://unsplash.com/developers
-const api = "your api"; // Replace with your Unsplash API key
+const api = "-hUU8FqYhkSb2Xrpt73NKuGAoufYtE9ZyqD_3p4EunY"; // Replace with your Unsplash API key
 const inp = document.getElementById("inp");
 const images = document.querySelector(".images");
 
